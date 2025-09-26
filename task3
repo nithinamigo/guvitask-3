@@ -1,0 +1,2 @@
+Created a S3 bucket and then created a cloud trail because S3 doesn’t write object logs directly to CloudWatch. the launched a ec2 isntance and connected it to a application load balancer.
+i have attached the screenshots
